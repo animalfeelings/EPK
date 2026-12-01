@@ -1,0 +1,341 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Animal Feelings EPK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Archivo:wdth,wght@75..100,400;75..100,600;75..100,800&display=swap" rel="stylesheet">
+<style>
+/* Layout concept: one dark, film-warm page led by Oli's own photography. Full-bleed hero, then a rhythm of
+   photo + text bands. Boldness sits in the type and the stage-orange accent; everything else stays quiet. */
+:root{
+  --bg:#0e0b0a;
+  --surface:#18120f;
+  --fg:#f4ece3;
+  --muted:#b5a89b;
+  --line:#2c231d;
+  --ember:#ff7a2b;
+  --on-ember:#140a04;
+  --scrim:rgba(14,11,10,.86);
+  --logo-w:block; --logo-b:none;
+  --font-display:'Fraunces',Georgia,serif;
+  --font-body:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:light){
+  :root:not([data-theme="dark"]){
+    --bg:#ece6df;--surface:#e1d9d0;--fg:#1b1411;--muted:#5f5348;--line:#cfc4b8;
+    --ember:#b93f05;--on-ember:#fff6ee;--scrim:rgba(236,230,223,.9);
+    --logo-w:none;--logo-b:block;color-scheme:light;
+  }
+}
+:root[data-theme="light"]{
+  --bg:#ece6df;--surface:#e1d9d0;--fg:#1b1411;--muted:#5f5348;--line:#cfc4b8;
+  --ember:#b93f05;--on-ember:#fff6ee;--scrim:rgba(236,230,223,.9);
+  --logo-w:none;--logo-b:block;color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:17px;line-height:1.55;padding-inline:0;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:20px}
+.logo-w{display:var(--logo-w)} .logo-b{display:var(--logo-b)}
+h1,h2,h3{font-family:var(--font-display);font-weight:900;line-height:1.02;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(2rem,5vw,3.6rem)}
+h3{font-size:1.5rem;line-height:1.1}
+p{margin:0;max-width:62ch}
+.eyebrow{font-weight:800;font-stretch:80%;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;color:var(--ember)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font:800 .85rem/1 var(--font-body);font-stretch:85%;text-transform:uppercase;letter-spacing:.12em;padding:.95rem 1.3rem;border:1.5px solid var(--fg);color:var(--fg);background:transparent;text-decoration:none;cursor:pointer;border-radius:0}
+.btn.solid{background:var(--ember);border-color:var(--ember);color:var(--on-ember)}
+.btn:hover{transform:translateY(-1px)}
+
+/* top bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--scrim);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+.bar img{height:26px;width:auto}
+.bar nav{display:flex;gap:22px;align-items:center}
+.bar nav a{font-weight:600;font-stretch:85%;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;text-decoration:none;color:var(--muted)}
+.bar nav a:hover{color:var(--fg)}
+.bar .btn{padding:.6rem .9rem}
+@media(max-width:720px){.bar nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{position:relative;min-height:min(80vh,780px);display:grid;align-items:end;isolation:isolate;overflow:hidden;--fg:#f4ece3;--muted:#d6cabd;--line:rgba(244,236,227,.28);--ember:#ff7a2b;--on-ember:#140a04;color:#f4ece3;background:#0e0b0a}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(14,11,10,.94) 0%,rgba(14,11,10,.6) 40%,rgba(14,11,10,.05) 78%)}
+.hero .wrap{padding-block:120px 44px;display:grid;gap:22px}
+.hero .mark{width:min(560px,86%);height:auto}
+.hero .tag{font-family:var(--font-display);font-weight:600;font-size:clamp(1.25rem,2.6vw,1.9rem);line-height:1.2;max-width:30ch;text-wrap:balance}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-block:1px solid var(--line);margin-top:8px}
+.facts div{padding:18px 18px 18px 0;min-width:0}
+.facts div+div{padding-left:18px;border-left:1px solid var(--line)}
+.facts dt{font-weight:800;font-stretch:80%;text-transform:uppercase;letter-spacing:.14em;font-size:.7rem;color:var(--muted);margin-bottom:6px}
+.facts dd{margin:0;font-family:var(--font-display);font-weight:600;font-size:1.08rem;line-height:1.25}
+@media(max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border-left:0;padding-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
+
+section{padding-block:clamp(56px,9vw,112px)}
+.head{display:grid;gap:14px;margin-bottom:36px}
+
+/* floor reel */
+.reel{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr) minmax(0,1.5fr);gap:14px;align-items:stretch}
+.clip{position:relative;background:var(--surface);overflow:hidden;min-height:420px}
+.clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.clip figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(0deg,rgba(0,0,0,.78),transparent);color:#f4ece3;font-weight:600;font-stretch:85%;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}
+figure{margin:0}
+@media(max-width:820px){.reel{grid-template-columns:1fr 1fr}.clip{min-height:320px}.clip:last-child{grid-column:1/-1;min-height:240px}}
+
+/* method */
+.method{background:var(--surface)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.step img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.step .n{font-family:var(--font-display);font-weight:900;font-size:3rem;line-height:1;color:var(--ember);margin-top:16px}
+.step h3{margin:6px 0 8px}
+.step p{color:var(--muted);font-size:.98rem}
+@media(max-width:820px){.steps{grid-template-columns:1fr;max-width:460px}}
+
+/* live formats */
+.formats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.fmt{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--line)}
+.fmt img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.fmt div{padding:22px;display:grid;gap:10px;align-content:start}
+.fmt p{color:var(--muted)}
+.heritage{margin-top:46px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:center}
+.heritage img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.heritage blockquote{margin:0;font-family:var(--font-display);font-weight:600;font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.25;text-wrap:balance}
+.heritage cite{display:block;margin-top:12px;font:600 .8rem var(--font-body);font-style:normal;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:820px){.formats,.heritage{grid-template-columns:1fr}}
+
+/* press */
+.press{background:var(--surface)}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.q{padding:26px 24px 26px 0;border-bottom:1px solid var(--line)}
+.q+.q{padding-left:24px;border-left:1px solid var(--line)}
+.q .src{font-weight:800;font-stretch:80%;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--ember)}
+.q p{font-family:var(--font-display);font-weight:600;font-size:1.3rem;line-height:1.25;margin:10px 0}
+.q small{color:var(--muted);font-size:.88rem}
+@media(max-width:820px){.quotes{grid-template-columns:1fr}.q,.q+.q{padding:22px 0;border-left:0}}
+.credits{margin-top:48px;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:28px}
+.credits ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.credits li{border:1px solid var(--line);padding:7px 12px;font-size:.92rem}
+.credits h3{font-size:1.2rem}
+.credits .grp{display:grid;gap:12px;align-content:start}
+@media(max-width:820px){.credits{grid-template-columns:1fr}}
+
+/* releases */
+.rel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start}
+.timeline{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.timeline li{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.timeline time{font-weight:800;font-stretch:80%;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem;color:var(--muted);padding-top:.35rem}
+.timeline b{font-family:var(--font-display);font-weight:600;font-size:1.25rem;display:block;line-height:1.2}
+.timeline span{color:var(--muted);font-size:.93rem}
+.timeline li.next time{color:var(--ember)}
+.rel .pic{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.rel .pic img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover}
+@media(max-width:820px){.rel{grid-template-columns:1fr}}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover}
+@media(max-width:620px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gal figcaption{font-size:.74rem;color:var(--muted);padding-top:5px}
+
+/* booking */
+.book{background:var(--ember);color:var(--on-ember)}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px;align-items:end}
+.book h2{font-size:clamp(2.4rem,7vw,5rem)}
+.book .eyebrow{color:var(--on-ember);opacity:.8}
+.book p{max-width:44ch;margin-top:14px}
+.book .mail{font-family:var(--font-display);font-weight:900;font-size:clamp(1.05rem,2.6vw,1.6rem);overflow-wrap:anywhere;user-select:all;line-height:1.2;margin:0 0 16px}
+.book .row{display:flex;flex-wrap:wrap;gap:10px}
+.book .btn{border-color:var(--on-ember);color:var(--on-ember)}
+.book .btn.solid{background:var(--on-ember);color:var(--ember)}
+.book small{display:block;margin-top:16px;opacity:.82}
+@media(max-width:820px){.book .wrap{grid-template-columns:1fr}}
+footer{padding-block:28px;color:var(--muted);font-size:.85rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+</style>
+
+<header class="bar">
+  <div class="wrap">
+    <a href="#top" aria-label="Animal Feelings home"><img class="logo-w" src="img/logo-white.png" alt="Animal Feelings"><img class="logo-b" src="img/logo-black.png" alt=""></a>
+    <nav aria-label="Sections">
+      <a href="#floor">On the floor</a><a href="#method">The sound</a><a href="#live">Live</a><a href="#press">Press</a><a href="#music">Music</a>
+      <a class="btn solid" href="#book">Book</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <img src="img/hero.jpg" alt="Oli Chang looking up into a band of warm light in a timber-lined room" fetchpriority="high">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" style="margin-bottom:18px">Electronic press kit · 2026–27</p>
+        <img class="mark" src="img/logo-white.png" alt="Animal Feelings">
+      </div>
+      <p class="tag">Piano-led dance music, played live and mixed for the floor. Oli Chang, between Bali and Sydney.</p>
+      <div class="row">
+        <a class="btn solid" href="#book">Book Animal Feelings</a>
+        <a class="btn" href="#floor">Watch the floor</a>
+      </div>
+      <dl class="facts">
+        <div><dt>Format</dt><dd>Live piano and synths, or DJ set</dd></div>
+        <div><dt>Latest release</dt><dd>Future EP, Aug 7, 2026</dd></div>
+        <div><dt>Toured with</dt><dd>Vampire Weekend, Empire of the Sun, Sky Ferreira</dd></div>
+        <div><dt>Labels</dt><dd>Tinted Records; Future Classic (as Theatre of Disco)</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <section id="floor">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">On the floor</p>
+        <h2>The room moves. The piano stays in the middle of it.</h2>
+        <p>Real sets from real rooms: keys, voice and decks at night, a packed boat party, and piano with the crowd close. No stage tricks.</p>
+      </div>
+      <div class="reel">
+        <figure class="clip"><video src="vid/clip-night.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Oli singing, playing keys and mixing at night under a full moon"></video><figcaption>Keys, voice and decks</figcaption></figure>
+        <figure class="clip"><video src="vid/clip-boat.mp4" muted loop playsinline autoplay preload="metadata" aria-label="A packed, pink-lit boat party with Oli at the decks"></video><figcaption>Sail Away boat party</figcaption></figure>
+        <figure class="clip"><video src="vid/clip-dusk.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Oli playing piano and singing, cutting between dusk, night and the crowd" style="object-position:50% 78%"></video><figcaption>Piano, voice, the crowd</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" class="method">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">The sound</p>
+        <h2>Every track starts at the piano.</h2>
+        <p>Oli writes the idea on piano, builds it out in synthesis, then adds voice. The live set follows the same path: you hear a track grow from a few notes into a full dance record.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><img src="img/piano-a.jpg" alt="Oli at an upright piano lit by projected underwater colour"><div class="n">1</div><h3>Piano</h3><p>The raw idea, played on its own. Chords and melody that hold up with nothing else around them.</p></article>
+        <article class="step"><img src="img/stage.jpg" alt="Oli at a keyboard on a stage built under an orange tent"><div class="n">2</div><h3>Synthesis</h3><p>Sound design, bass and kick arrive and turn the idea into something a room can dance to.</p></article>
+        <article class="step"><img src="img/mic.jpg" alt="Silhouette of Oli at a microphone and laptop against blue projections"><div class="n">3</div><h3>Voice</h3><p>Vocals go on last, sung live or layered, so the song sits on top of the groove instead of under it.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="live">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Live and DJ</p>
+        <h2>Two ways to put Animal Feelings on a bill.</h2>
+      </div>
+      <div class="formats">
+        <article class="fmt"><img src="img/piano-c.jpg" alt="Oli playing piano in front of projected shallow-water light"><div><h3>Live set</h3><p>Piano, synths and vocals played in the room. It suits a headline slot, a sunset set, or a venue that wants something more than a laptop.</p></div></article>
+        <article class="fmt"><img src="img/decks.jpg" alt="Oli at the decks and microphone on stage, lit by blue beams of light"><div><h3>DJ set</h3><p>Disco, house and Animal Feelings records mixed for the floor. Built for late sets, loft parties and residencies.</p></div></article>
+      </div>
+      <div style="margin-top:46px">
+        <p class="eyebrow" style="margin-bottom:14px">Recent and upcoming shows</p>
+        <ul class="timeline">
+          <li class="next"><time>Easter 2027</time><div><b>Rabbits Eat Lettuce</b><span>Upcoming</span></div></li>
+          <li><time>13–15 Nov 2026</time><div><b>Subsonic Festival</b><span>Riverwood Downs, NSW (Worimi Country)</span></div></li>
+        </ul>
+      </div>
+      <div class="heritage">
+        <img src="img/crowd.jpg" alt="Oli's silhouette in blue haze with a crowd behind him">
+        <div>
+          <p class="eyebrow" style="margin-bottom:12px">Where it came from</p>
+          <blockquote>"The best thing about living in NY is that you're surrounded by talented ambitious people who want to collaborate."<cite>Oli Chang</cite></blockquote>
+          <p style="margin-top:20px;color:var(--muted)">Oli founded Loveless Nights, a cult and wildly diverse dance party at El Cortez in Brooklyn. It became the testing ground where the first Animal Feelings records were played to a crowd before release.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="press" class="press">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Press and credits</p>
+        <h2>Written about, and recorded with, a lot of good people.</h2>
+      </div>
+      <div class="quotes">
+        <article class="q"><span class="src">Stereogum · Aug 2016</span><p>"Gauzy, floating" vocals over synth work and atmospheric sweeps, with an "ear-worm hook" chorus.</p><small>On "Chemical Love" (feat. Nomi Ruiz), single from the debut Animal Feelings album.</small></article>
+        <article class="q"><span class="src">The Music · Nov 2018</span><p>"We're attempting to capture the feeling of letting go of all expectations."</p><small>Oli Chang on "Moment" (feat. IRO), in a Top Fives feature on his collaborations.</small></article>
+        <article class="q"><span class="src">27 Magazine · Dec 2018</span><p>A "well known Australian producer," featured on the release of the Soft Touches EP.</p><small>Oli lists Steve Reich, Jon Hopkins, Seb Wildblood, Tiger And Woods and Aphex Twin as favourites.</small></article>
+      </div>
+      <div class="credits">
+        <div class="grp"><h3>Projects and labels</h3><ul><li>High Highs</li><li>Theatre of Disco</li><li>LEON DREAM (with Murat Kilic)</li><li>Future Classic</li><li>Tinted Records</li></ul></div>
+        <div class="grp"><h3>Collaborators</h3><ul><li>Nomi Ruiz</li><li>IRO</li><li>Zac Colwell (Fancy Feeling)</li><li>Anya Marina</li><li>Judi Jackson</li><li>ZEEBA</li><li>Lenka</li><li>Murat Kilic</li><li>Jack Milas</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="music">
+    <div class="wrap rel">
+      <div>
+        <div class="head" style="margin-bottom:26px">
+          <p class="eyebrow">Music</p>
+          <h2>A new single every four weeks, starting November.</h2>
+          <p>Animal Feelings is now electronic and dance only. The piano and ambient side lives under Oli's own name, Oliver Claridge. The singles build into a full album in 2027.</p>
+        </div>
+        <ul class="timeline">
+          <li><time>Nov 6, 2026</time><div><b>Sail Away</b><span>First single of the new run</span></div></li>
+          <li><time>Aug 7, 2026</time><div><b>Future EP</b><span>Latest release</span></div></li>
+          <li><time>2018</time><div><b>Soft Touches EP</b><span>Sexy-flip disco and solo piano, with synth-heavy bass drops</span></div></li>
+          <li><time>2016</time><div><b>Animal Feelings</b><span>Debut album, with "Chemical Love" ft. Nomi Ruiz</span></div></li>
+        </ul>
+      </div>
+      <div class="pic">
+        <img src="img/portrait-a.jpg" alt="Oli in a patterned shirt, lit by a beam of warm light">
+        <img src="img/lake.jpg" alt="Oli at a lakeside keyboard rig at dusk" style="margin-top:44px">
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="head" style="margin-bottom:22px"><p class="eyebrow">Photos</p></div>
+      <div class="gal">
+        <figure><img src="img/portrait-b.jpg" alt="Oli lying back in a red booth, looking up"></figure>
+        <figure><img src="img/bw.jpg" alt="Black and white portrait of Oli with a hand in his hair"></figure>
+        <figure><img src="img/piano-b.jpg" alt="Oli playing piano against a warm orange projection"><figcaption>Photo: Declan Blackall</figcaption></figure>
+        <figure><img src="img/portrait-c.jpg" alt="Oli half hidden behind a palm leaf"></figure>
+        <figure><img src="img/portrait-d.jpg" alt="Oli leaning on a blue-lit tiled wall"></figure>
+        <figure><img src="img/piano-d.jpg" alt="Oli at the piano in violet and blue light"><figcaption>Photo: Declan Blackall</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="book">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Booking</p>
+        <h2>Let's put it on your floor.</h2>
+        <p>Tell us the date, the room and the format you have in mind. Tech rider, stage plot and high-resolution photos and logos are sent on request.</p>
+      </div>
+      <div>
+        <p class="mail" id="mail">oliverclaridgechang@gmail.com</p>
+        <div class="row">
+          <button class="btn solid" id="copy" type="button">Copy email</button>
+          <a class="btn" href="https://www.instagram.com/animal_feelings/" rel="noopener">@animal_feelings</a>
+        </div>
+        <small id="copied" role="status"></small>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>Animal Feelings · Oli Chang · Bali and Sydney</span><span>EPK updated November 2026</span></div></footer>
+
+<script>
+(function(){
+  var b=document.getElementById('copy'),m=document.getElementById('mail'),s=document.getElementById('copied');
+  function sel(){var r=document.createRange();r.selectNodeContents(m);var g=getSelection();g.removeAllRanges();g.addRange(r);}
+  b.addEventListener('click',function(){
+    var t=m.textContent.trim();
+    var done=function(){s.textContent='Email copied.';};
+    var fail=function(){sel();s.textContent='Press copy to take the selected address.';};
+    try{navigator.clipboard.writeText(t).then(done,fail);}catch(e){fail();}
+  });
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.clip video').forEach(function(v){
+    if(rm){v.removeAttribute('autoplay');v.pause();v.controls=true;}
+    else{var p=v.play();if(p&&p.catch)p.catch(function(){v.controls=true;});}
+  });
+})();
+</script>
+
+</body></html>
